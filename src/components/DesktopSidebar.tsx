@@ -16,18 +16,31 @@ const ITEMS = [
 
 export function FluxLogo({ size = 40 }: { size?: number }) {
   return (
-    <span
-      className="flex items-center justify-center rounded-[26%] border border-primary2/60 bg-gradient-to-b from-primary2 to-[#5B21B6]"
-      style={{ width: size, height: size }}
-      aria-hidden
-    >
-      <svg width={size * 0.54} height={size * 0.54} viewBox="0 0 24 24" fill="none">
-        <path
-          d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"
-          fill="#FFFFFF"
-        />
-      </svg>
-    </span>
+    <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden>
+      <defs>
+        <linearGradient id="fluxLogoGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#8B5CF6" />
+          <stop offset="1" stopColor="#5B21B6" />
+        </linearGradient>
+      </defs>
+      <rect x="1" y="1" width="30" height="30" rx="9" fill="url(#fluxLogoGrad)" />
+      <rect
+        x="1.75"
+        y="1.75"
+        width="28.5"
+        height="28.5"
+        rx="8.25"
+        fill="none"
+        stroke="rgba(255,255,255,0.18)"
+        strokeWidth="1.5"
+      />
+      <g fill="#FFFFFF">
+        <rect x="9.4" y="7" width="4.4" height="18" rx="2.2" />
+        <rect x="9.4" y="7" width="11.6" height="4.4" rx="2.2" />
+        <rect x="9.4" y="15.8" width="8.6" height="4.4" rx="2.2" />
+        <path d="M17.6 13.5 L24.6 18 L17.6 22.5 Z" />
+      </g>
+    </svg>
   );
 }
 

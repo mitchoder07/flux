@@ -16,8 +16,13 @@ export default function CaseStudyPage() {
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2.5">
             <span className="flex h-8 w-8 items-center justify-center rounded-[26%] border border-[#8B5CF6]/50 bg-gradient-to-b from-[#8B5CF6] to-[#5B21B6]">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden>
-                <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z" fill="#FFFFFF" />
+              <svg width="18" height="18" viewBox="0 0 32 32" aria-hidden>
+                <g fill="#FFFFFF">
+                  <rect x="9.4" y="7" width="4.4" height="18" rx="2.2" />
+                  <rect x="9.4" y="7" width="11.6" height="4.4" rx="2.2" />
+                  <rect x="9.4" y="15.8" width="8.6" height="4.4" rx="2.2" />
+                  <path d="M17.6 13.5 L24.6 18 L17.6 22.5 Z" />
+                </g>
               </svg>
             </span>
             <span className="text-[15px] font-bold tracking-wide text-[#0F172A]">FLUX</span>

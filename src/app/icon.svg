@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="fluxIconGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#5B21B6"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="30" height="30" rx="9" fill="url(#fluxIconGrad)"/>
+  <rect x="1.75" y="1.75" width="28.5" height="28.5" rx="8.25" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1.5"/>
+  <g fill="#FFFFFF">
+    <rect x="9.4" y="7" width="4.4" height="18" rx="2.2"/>
+    <rect x="9.4" y="7" width="11.6" height="4.4" rx="2.2"/>
+    <rect x="9.4" y="15.8" width="8.6" height="4.4" rx="2.2"/>
+    <path d="M17.6 13.5 L24.6 18 L17.6 22.5 Z"/>
+  </g>
+</svg>
