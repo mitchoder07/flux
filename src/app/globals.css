@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, "SF Mono", monospace;
+}
+
+@theme {
+  --color-base: #0b0f1a;
+  --color-panel: #0c1220;
+  --color-card: #151c2e;
+  --color-field: #0e1526;
+  --color-line: #1e2433;
+  --color-hair: #1a2236;
+  --color-ink: #f2f5fa;
+  --color-ink2: #94a3b8;
+  --color-ink3: #64748b;
+  --color-primary: #7c3aed;
+  --color-primary2: #8b5cf6;
+  --color-primary3: #a78bfa;
+  --color-up: #10b981;
+  --color-up2: #34d399;
+  --color-down: #ef4444;
+  --color-down2: #f87171;
+  --color-warn: #f59e0b;
+  --color-warn2: #fbbf24;
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: var(--color-base);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #262f47;
+  border-radius: 3px;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #262f47 transparent;
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+@keyframes flux-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #131a2c 25%, #1b2438 45%, #131a2c 65%);
+  background-size: 200% 100%;
+  animation: flux-shimmer 1.2s linear infinite;
+}
+
+@keyframes flux-scan {
+  0% {
+    top: 12%;
+  }
+  50% {
+    top: 84%;
+  }
+  100% {
+    top: 12%;
+  }
+}
+
+.scanline {
+  animation: flux-scan 2.2s ease-in-out infinite;
+}
