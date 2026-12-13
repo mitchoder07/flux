@@ -91,8 +91,13 @@ export default function ReceivePage() {
               marginSize={0}
             />
             <span className="absolute left-1/2 top-1/2 flex h-11 w-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-xl border-4 border-white bg-primary">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden>
-                <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z" fill="#FFFFFF" />
+              <svg width="18" height="18" viewBox="0 0 32 32" fill="none" aria-hidden>
+                <g fill="#FFFFFF" transform="translate(-9.5 -8) scale(1.5)">
+                  <rect x="9.4" y="7" width="4.4" height="18" rx="2.2" />
+                  <rect x="9.4" y="7" width="11.6" height="4.4" rx="2.2" />
+                  <rect x="9.4" y="15.8" width="8.6" height="4.4" rx="2.2" />
+                  <path d="M17.6 13.5 24.6 18 17.6 22.5Z" />
+                </g>
               </svg>
             </span>
           </div>

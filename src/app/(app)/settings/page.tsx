@@ -5,7 +5,6 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import {
   Bell,
-  BookOpen,
   ChevronRight,
   CreditCard,
   HelpCircle,
@@ -293,8 +292,13 @@ export default function SettingsPage() {
       <BottomSheet open={about} onClose={() => setAbout(false)} title="About Flux">
         <div className="flex flex-col items-center py-2 text-center">
           <span className="flex h-16 w-16 items-center justify-center rounded-[26%] border border-primary2/60 bg-gradient-to-b from-primary2 to-[#5B21B6]">
-            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden>
-              <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z" fill="#FFFFFF" />
+            <svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden>
+              <g fill="#FFFFFF" transform="translate(-4.4 -3.2) scale(1.2)">
+                <rect x="9.4" y="7" width="4.4" height="18" rx="2.2" />
+                <rect x="9.4" y="7" width="11.6" height="4.4" rx="2.2" />
+                <rect x="9.4" y="15.8" width="8.6" height="4.4" rx="2.2" />
+                <path d="M17.6 13.5 24.6 18 17.6 22.5Z" />
+              </g>
             </svg>
           </span>
           <p className="mt-3 text-[17px] font-bold text-ink">Flux</p>
@@ -303,12 +307,6 @@ export default function SettingsPage() {
             A mobile first wallet for everyday money in West Africa. Hold stablecoins, send money home and swap
             between naira and crypto in seconds.
           </p>
-          <Link
-            href="/case-study"
-            className="mt-5 flex h-12 w-full items-center justify-center gap-2 rounded-full border border-primary/50 bg-primary/10 text-sm font-semibold text-primary3"
-          >
-            <BookOpen className="h-4 w-4" /> View the design case study
-          </Link>
         </div>
       </BottomSheet>
 

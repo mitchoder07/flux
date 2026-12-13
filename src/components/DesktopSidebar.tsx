@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { Home, LineChart, Repeat, Wallet, Settings, LogOut, BookOpen, CreditCard } from "lucide-react";
+import { Home, LineChart, Repeat, Wallet, Settings, LogOut, CreditCard } from "lucide-react";
 import { useFlux } from "@/lib/store";
 
 const ITEMS = [
@@ -82,13 +82,6 @@ export function DesktopSidebar() {
             </Link>
           );
         })}
-        <Link
-          href="/case-study"
-          className="mt-2 flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium text-ink2 transition-colors hover:bg-card hover:text-ink"
-        >
-          <BookOpen className="h-[18px] w-[18px]" />
-          Case study
-        </Link>
       </nav>
 
       <div className="border-t border-line p-4">
