@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { useRouter } from "next/navigation";
 import { ScanFace } from "lucide-react";
 import { AuthShell, FieldLabel, FieldError, Input, PrimaryButton, AuthFooterLink } from "@/components/AuthUI";
@@ -16,11 +16,17 @@ export default function LoginPage() {
   const router = useRouter();
   const login = useFlux((s) => s.login);
   const toast = useFlux((s) => s.toast);
+  const authed = useFlux((s) => s.authed);
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [errors, setErrors] = useState<Errors>({});
   const [forgot, setForgot] = useState(false);
   const [forgotEmail, setForgotEmail] = useState("");
+
+  // Already signed in - don't show the login form again.
+  useEffect(() => {
+    if (authed) router.replace("/home");
+  }, [authed, router]);
 
   const submit = () => {
     const e: Errors = {};

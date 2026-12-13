@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { useRouter } from "next/navigation";
 import { Eye, EyeOff, Check } from "lucide-react";
 import { AuthShell, FieldLabel, FieldError, Input, PrimaryButton, AuthFooterLink } from "@/components/AuthUI";
@@ -16,12 +16,18 @@ interface Errors {
 export default function SignupPage() {
   const router = useRouter();
   const login = useFlux((s) => s.login);
+  const authed = useFlux((s) => s.authed);
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [confirm, setConfirm] = useState("");
   const [show, setShow] = useState(false);
   const [terms, setTerms] = useState(false);
   const [errors, setErrors] = useState<Errors>({});
+
+  // Already signed in - skip signup and go straight to the app.
+  useEffect(() => {
+    if (authed) router.replace("/home");
+  }, [authed, router]);
 
   const strength = passwordStrength(password);
 
